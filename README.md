@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi, I'm Smrutikanta Das 👋
 
-<!--
-**Smrutikanta-DE/Smrutikanta-DE** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Data Engineer | Azure • Databricks • PySpark • SQL • Python**
 
-Here are some ideas to get you started:
+I bring 2+ years of Software Testing and Automation experience to Data Engineering, with a focus on reliable, high-quality data.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Tech Stack
+- **Data Engineering:** Azure Data Factory, Databricks, PySpark, Apache Spark, Delta Lake
+- **Languages:** Python, SQL
+- **Reporting & Tools:** Power BI, Git, GitHub, Jira
+
+## 🚀 Projects
+- [KitchenToDoor: Food-Delivery Data Platform](https://github.com/Smrutikanta-DE/kitchentodoor-data-platform)
+- [Banking Transaction Data Engineering Platform](https://github.com/Smrutikanta-DE/banking-transaction-data-engineering-platform)
+
+## 📫 Connect
+- LinkedIn: <https://www.linkedin.com/in/smrutikantadas>
